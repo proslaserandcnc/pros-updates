@@ -1,13 +1,9 @@
 {
-  "version": "1.48",
+  "version": "1.49",
   "released": "2026-12-01",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Send Proof window: the Send Proof button attaches the proof to your email for you. Gmail users get 3 easy steps.",
-    "Proof files are now named CUSTOMER-PROOF plus your quote number, so they don't get mixed up with design files.",
-    "Stock Length, Stock Width and Total Paid now start empty on a new project.",
-    "3D View shows the juice groove cut with a round-bottom bit, and tray pockets with rounded corners.",
-    "Help now explains sending proofs by email and by text.",
-    "Also includes v1.43 to v1.47: Close button, Duplicate (Ctrl+D), rotate handle, spinnable 3D View and cleaner imported SVGs."
+    "What's New lines can now be clicked to read more about each change.",
+    "Also includes everything from v1.48: Send Proof button, CUSTOMER-PROOF file names, empty stock boxes on new projects, juice groove depth in 3D and more."
   ]
 }
