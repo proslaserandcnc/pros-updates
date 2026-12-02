@@ -3,11 +3,11 @@
   "released": "2026-12-01",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Stacked Text tab for CNC stacked signs: type 1 to 3 lines and it plans one solid piece carved down in levels.",
+    "New Stacked Text tab for CNC stacked signs: carved in levels from one piece of wood, with hog, detail and optional V-bit, plus its own 3D View.",
     "The top toolbar (Undo, Redo, Export, Open, Save, New Project) works in Stacked Text too.",
-    "Hover over a button to see its keyboard shortcut.",
-    "New Keyboard Shortcuts list: click the keyboard button next to Help, or press the ? key.",
+    "Hover over a button to see its keyboard shortcut, plus a new Keyboard Shortcuts list.",
     "Save with Ctrl+S and open with Ctrl+O.",
-    "What's New lines can now be clicked to read more about each change."
+    "What's New lines can be clicked to read more about each change.",
+    "Also includes everything from v1.48: Send Proof button, CUSTOMER-PROOF file names, empty stock boxes and juice groove depth in 3D."
   ]
 }
