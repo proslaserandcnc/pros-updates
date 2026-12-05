@@ -1,8 +1,11 @@
 {
-  "version": "2.1",
-  "released": "2026-12-01",
+  "version": "2.2",
+  "released": "2026-12-05",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Machine time on the Pricing screen is right from the start. It used to show 30 min for each machine until the stock board was filled in."
+    "Proofs are now PDF files that open on any phone, right inside the email.",
+    "New Project Name and Quote # boxes at the top of the screen. They go on the quote, the proof and the saved file names.",
+    "Quote numbers count up on their own with each New Project (Q-1001, Q-1002, Q-1003...).",
+    "Your version number now shows at the top of the screen, next to PROS Maker Studio."
   ]
 }
