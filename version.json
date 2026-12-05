@@ -1,10 +1,8 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "released": "2026-12-05",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Stacked Text: each word now exports as its own piece and color, with the depth in the layer name.",
-    "Stacked Text: new Carved down sliders for each word and the base.",
-    "The browser tab now shows the right version number."
+    "Bug reports can now include photos or a video. Press Add Photos or Video on the Feedback screen, then send. A window helps you email them with your report number."
   ]
 }
