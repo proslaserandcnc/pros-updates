@@ -1,11 +1,10 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "released": "2026-12-05",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Proofs are now PDF files that open on any phone, right inside the email.",
-    "New Project Name and Quote # boxes at the top of the screen. They go on the quote, the proof and the saved file names.",
-    "Quote numbers count up on their own with each New Project (Q-1001, Q-1002, Q-1003...).",
-    "Your version number now shows at the top of the screen, next to PROS Maker Studio."
+    "Stacked Text: each word now exports as its own piece and color, with the depth in the layer name.",
+    "Stacked Text: new Carved down sliders for each word and the base.",
+    "The browser tab now shows the right version number."
   ]
 }
