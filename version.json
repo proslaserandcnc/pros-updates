@@ -1,8 +1,11 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "released": "2026-12-05",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Bug reports can now include photos or a video. Press Add Photos or Video on the Feedback screen, then send. A window helps you email them with your report number."
+    "New Shop Setup: set up your machines, labor rate and machine rates in about 2 minutes. To find it, click Pricing on the left side, then Shop Setup at the top of the panel on the right.",
+    "Bug reports can now include photos or a video. Press Add Photos or Video on the Feedback screen, then send. A window helps you email them with your report number.",
+    "Type an exact size for text and graphics. Use the small box next to the Letter Height or Size slider, like 5 mm or 1 in, then press Enter.",
+    "Dragging an item across from another now snaps it to the same gap from the safe-zone border, measured from the outside edges, so both sides come out even."
   ]
 }
