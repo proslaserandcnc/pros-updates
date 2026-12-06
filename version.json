@@ -1,17 +1,9 @@
 {
-  "version": "2.5",
-  "released": "2026-12-05",
+  "version": "2.6",
+  "released": "2026-12-06",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Shop Setup: set up your machines and rates in about 2 minutes (Pricing > Shop Setup).",
-    "Type an exact size for text and graphics in the new box next to the Letter Height and Size sliders.",
-    "Dragging now snaps items to the same gap from the edge, using their outside edges.",
-    "Stacked Text: the toolpath steps (which color gets which operation, depths and bits) are written right in the exported file.",
-    "Stacked Text: the base pocket comes in ready to go, with every word already cut out of it. No welding needed.",
-    "Stacked Text: export colors are now easy to see (red top word, blue second word, orange third word, green base pocket).",
-    "Bug reports can now include photos or a video, with easy screenshot steps.",
-    "Stacked Text: each word now exports as its own piece in its own color.",
-    "Stacked Text: new sliders set how deep each word and the base are carved.",
-    "The browser tab now shows the right version number."
+    "Help: \"Show me where\" now keeps blinking with an orange arrow until you click the spot.",
+    "Help: finding fonts in Stacked Text now works. \"Show me where\" takes you to each line's font list."
   ]
 }
