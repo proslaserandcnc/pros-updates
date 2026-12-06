@@ -3,9 +3,13 @@
   "released": "2026-12-05",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Shop Setup: set up your machines, labor rate and machine rates in about 2 minutes. To find it, click Pricing on the left side, then Shop Setup at the top of the panel on the right.",
-    "Bug reports can now include photos or a video. Press Add Photos or Video on the Feedback screen, then send. A window helps you email them with your report number.",
-    "Type an exact size for text and graphics. Use the small box next to the Letter Height or Size slider, like 5 mm or 1 in, then press Enter.",
-    "Dragging an item across from another now snaps it to the same gap from the safe-zone border, measured from the outside edges, so both sides come out even."
+    "New Shop Setup: set up your machines and rates in about 2 minutes (Pricing > Shop Setup).",
+    "Type an exact size for text and graphics in the new box next to the Letter Height and Size sliders.",
+    "Dragging now snaps items to the same gap from the edge, using their outside edges.",
+    "Stacked Text: export colors are now easy to see (red top word, blue second word, orange third word, green frame edge).",
+    "Bug reports can now include photos or a video, with easy screenshot steps.",
+    "Stacked Text: each word now exports as its own piece in its own color.",
+    "Stacked Text: new sliders set how deep each word and the base are carved.",
+    "The browser tab now shows the right version number."
   ]
 }
