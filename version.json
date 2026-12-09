@@ -1,11 +1,11 @@
 {
-  "version": "2.9",
+  "version": "2.10",
   "released": "2026-12-09",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Customer Order screen for craft shows and walk-in customers: big shape pictures, tap one, pick size and wood, type the engraving, agree, sign and date.",
-    "Start Designing loads the customer's order right into the Design screen.",
-    "Print a picture-only shape catalog with numbers and sizes (no prices). Save it as a PDF to email or text.",
-    "Customer Order Settings: pick your woods, write your agreement wording, hide state boards, set a PIN, and reprint signed orders."
+    "New Print Booklet on the Customer Order screen: take paper to a craft show instead of your laptop.",
+    "Print every board shape and tray shape, every wood (with wood pictures) and every saying, all numbered so customers can circle what they want.",
+    "Printable Customer Order Sheet: name, phone, email, date, shape, size, wood, saying, your own words, shop-use price and deposit, agreement, signature and date.",
+    "Pick which pages to print and how many order sheets. Pages print as pictures with no prices; save as PDF to keep a copy."
   ]
 }
