@@ -1,12 +1,11 @@
 {
-  "version": "2.8",
-  "released": "2026-12-06",
+  "version": "2.9",
+  "released": "2026-12-09",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Pricing: lots more lasers to pick from: AtomStack, Comgrow Z1, Creality Falcon, Longer Ray5, Ortur, Sculpfun, Two Trees and xTool. Pick yours and its starting speeds fill in.",
-    "Laser not listed? Pick the \"any brand\" choice that matches its wattage (5W, 10W, 20W or 40W).",
-    "The top toolbar now stays on one row on most screens.",
-    "The window title now shows your real version number.",
-    "Pricing: \"Standard Retail (1.0x Markup)\" now says \"No Bulk Discount (Regular Price)\". The math didn't change."
+    "New Customer Order screen for craft shows and walk-in customers: big shape pictures, tap one, pick size and wood, type the engraving, agree, sign and date.",
+    "Start Designing loads the customer's order right into the Design screen.",
+    "Print a picture-only shape catalog with numbers and sizes (no prices). Save it as a PDF to email or text.",
+    "Customer Order Settings: pick your woods, write your agreement wording, hide state boards, set a PIN, and reprint signed orders."
   ]
 }
