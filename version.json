@@ -1,12 +1,11 @@
 {
-  "version": "2.11",
+  "version": "2.12",
   "released": "2026-12-09",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Print Booklet on the Customer Order screen: take paper to a craft show instead of your laptop.",
-    "Print every board shape and tray shape, every wood (with wood pictures) and every saying, all numbered so customers can circle what they want.",
-    "Printable Customer Order Sheet: name, phone, email, date, shape, size, wood, saying, your own words, shop-use price and deposit, agreement, signature and date.",
-    "Preview any section on screen before printing, and print just that section when you need more.",
-    "Pages print as pictures with no prices; save as PDF to keep a copy."
+    "New Email Booklet button: email the order booklet to a customer as one PDF, with the email words already written.",
+    "The customer circles the shape, wood and saying, fills in and signs the order sheet, and sends it back.",
+    "Print Booklet: print every board shape, tray shape, wood and saying, plus customer order sheets, for craft shows.",
+    "Preview any section on screen before printing or emailing."
   ]
 }
