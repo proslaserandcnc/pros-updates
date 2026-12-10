@@ -1,8 +1,11 @@
 {
-  "version": "2.15",
+  "version": "2.17",
   "released": "2026-12-10",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
+    "Click a text box, graphic or pocket and its settings jump to the top of the right panel",
+    "The Fit size to the shape checkbox is gone: shapes always keep a size that suits them, and a note tells you when the size changes",
+    "New -45° Rotate button for text and graphics",
     "Stacked Text: click the \"too deep for this wood\" warning to jump to the slider that fixes it",
     "Stacked Text: the sample name is now PROVENCHERS",
     "Catch-All Tray: slide rim text left or right, type an exact spot, and center it at the top or bottom",
