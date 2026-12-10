@@ -1,11 +1,14 @@
 {
-  "version": "2.14",
-  "released": "2026-12-09",
+  "version": "2.15",
+  "released": "2026-12-10",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Board and tray exports now have a note under the design saying what each color or layer is for (on T1 in SVG, SETUP_NOTES_DO_NOT_CUT in DXF). Delete it any time.",
-    "New board shape: Cutout Handles (Hand Slots), with two hand slots cut through for easy carrying.",
-    "New Email Booklet button: email the order booklet to a customer as one PDF, with the email words already written.",
-    "Print Booklet: print every board shape, tray shape, wood and saying, plus customer order sheets, for craft shows."
+    "Stacked Text: click the \"too deep for this wood\" warning to jump to the slider that fixes it",
+    "Stacked Text: the sample name is now PROVENCHERS",
+    "Catch-All Tray: slide rim text left or right, type an exact spot, and center it at the top or bottom",
+    "Catch-All Tray: every pocket shows its number on the tray",
+    "Pick a small item that's hidden under or between other items (click again for the next one)",
+    "Text box numbers now match in the layer list, and copies get the next number",
+    "License: if the program asks for your key again, it explains why and links to your Polar portal"
   ]
 }
