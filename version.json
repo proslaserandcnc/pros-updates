@@ -1,8 +1,9 @@
 {
-  "version": "2.18",
+  "version": "2.19",
   "released": "2026-12-10",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
+    "Removed the Layer Order & Groups section: exports put everything in one group",
     "With a juice groove, the safe zone stops at 1\" so your design never runs into the groove",
     "Click a text box, graphic or pocket and its settings jump to the top of the right panel",
     "The Fit size to the shape checkbox is gone: shapes always keep a size that suits them, and a note tells you when the size changes",
