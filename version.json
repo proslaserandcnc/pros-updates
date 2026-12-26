@@ -1,9 +1,11 @@
 {
-  "version": "2.20",
+  "version": "3",
   "released": "2026-12-26",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Important: keeps the built-in fonts loading and exporting after the font website changed its files",
-    "Three new stencil fonts: Stardos Stencil, Allerta Stencil and Saira Stencil"
+    "New Flip to Back button: put your logo, text or graphics on the back of boards, trays and Stacked Text signs",
+    "Add My Logo remembers your logo, so it goes on any project with one click",
+    "Front and back export as separate files, with a note on how to flip the wood",
+    "Customer proofs, prices and the 3D View now include the back (proofs and prices on boards and trays)"
   ]
 }
