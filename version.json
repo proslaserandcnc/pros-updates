@@ -1,11 +1,13 @@
 {
-  "version": "3",
+  "version": "3.1",
   "released": "2026-12-26",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New Flip to Back button: put your logo, text or graphics on the back of boards, trays and Stacked Text signs",
-    "Add My Logo remembers your logo, so it goes on any project with one click",
-    "Front and back export as separate files, with a note on how to flip the wood",
-    "Customer proofs, prices and the 3D View now include the back (proofs and prices on boards and trays)"
+    "Flip to Back: put your logo, text or a design on the back of boards, trays and Stacked Text",
+    "Add My Logo: the program remembers your logo, so one click puts it on",
+    "Customer proofs, prices and the 3D View now include the back on boards and trays",
+    "Fixed: Make Approval Proof saves the PDF more reliably, with a Save it again button",
+    "If the size, price or your email is missing, a window tells you and takes you to the right box",
+    "New filled star in the Patriotic graphics"
   ]
 }
