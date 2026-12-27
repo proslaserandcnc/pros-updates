@@ -1,8 +1,10 @@
 {
-  "version": "3.1",
-  "released": "2026-12-26",
+  "version": "3.2",
+  "released": "2026-12-27",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
+    "3D View: pocket and V-carve lettering and graphics now look carved into the wood",
+    "3D View: carving is color coded, blue for pocket and orange for V-carve, with a color key in the corner",
     "Flip to Back: put your logo, text or a design on the back of boards, trays and Stacked Text",
     "Add My Logo: the program remembers your logo, so one click puts it on",
     "Customer proofs, prices and the 3D View now include the back on boards and trays",
