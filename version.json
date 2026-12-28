@@ -1,11 +1,11 @@
 {
-  "version": "3.3",
-  "released": "2026-12-27",
+  "version": "3.4",
+  "released": "2026-12-28",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Flip to Back: the back now shows only the wood and your logo, text or graphics, with no guide lines",
-    "Works on boards, trays and Stacked Text",
-    "Your design still stays a safe distance from the edge on boards and trays",
-    "The safe zone line is also left out of the back's export file"
+    "New AA, aa and Aa buttons switch your text to capitals, lowercase or first-letter capitals",
+    "They're by every text box on boards, trays and Stacked Text, front and back",
+    "Highlight part of your text to change only that part",
+    "On boards and trays, letters shrink to stay inside the safe zone if capitals are too wide"
   ]
 }
