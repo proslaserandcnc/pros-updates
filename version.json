@@ -1,11 +1,13 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "released": "2026-12-28",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Stacked Text: every word can stand at any height, in any order, with its own How high it stands slider",
-    "Stacked Text: fixed words getting stuck low with only a small lip showing",
-    "Stacked Text: the floor stays where you set it when you raise or lower a word",
-    "Stacked Text: a note warns you if two overlapping words are the same height and would run together"
+    "Stacked Text: pick from over 100 shapes, the same ones the boards have, with a raised border if you want it",
+    "Stacked Text: pick your wood and see it on the preview and in the 3D View",
+    "Stacked Text: common sizes in one click, or type your own",
+    "Stacked Text: 12 ready-made signs to start from",
+    "Stacked Text: every word can stand at any height, with its own How high it stands slider",
+    "Stacked Text: fixed words getting stuck low with only a small lip showing"
   ]
 }
