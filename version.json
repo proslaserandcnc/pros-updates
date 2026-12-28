@@ -1,11 +1,12 @@
 {
-  "version": "3.4",
+  "version": "3.6",
   "released": "2026-12-28",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "New AA, aa and Aa buttons switch your text to capitals, lowercase or first-letter capitals",
-    "They're by every text box on boards, trays and Stacked Text, front and back",
-    "Highlight part of your text to change only that part",
-    "On boards and trays, letters shrink to stay inside the safe zone if capitals are too wide"
+    "Stacked Text: click any word on the preview and drag it where you want it",
+    "Stacked Text: add graphics, your own .svg files or your logo to the front of the sign",
+    "Stacked Text: set your board width and height, and the board stays that size while you change the words",
+    "Stacked Text: oval signs are true ovals now, and the letters no longer run off the edge",
+    "New AA, aa and Aa buttons switch your text to capitals, lowercase or first-letter capitals on boards, trays and Stacked Text"
   ]
 }
