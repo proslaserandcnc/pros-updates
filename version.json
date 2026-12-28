@@ -1,12 +1,11 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "released": "2026-12-28",
   "download": "https://polar.sh/pros-laser-and-cnc/portal",
   "notes": [
-    "Stacked Text: click any word on the preview and drag it where you want it",
-    "Stacked Text: add graphics, your own .svg files or your logo to the front of the sign",
-    "Stacked Text: set your board width and height, and the board stays that size while you change the words",
-    "Stacked Text: oval signs are true ovals now, and the letters no longer run off the edge",
-    "New AA, aa and Aa buttons switch your text to capitals, lowercase or first-letter capitals on boards, trays and Stacked Text"
+    "Stacked Text: every word can stand at any height, in any order, with its own How high it stands slider",
+    "Stacked Text: fixed words getting stuck low with only a small lip showing",
+    "Stacked Text: the floor stays where you set it when you raise or lower a word",
+    "Stacked Text: a note warns you if two overlapping words are the same height and would run together"
   ]
 }
